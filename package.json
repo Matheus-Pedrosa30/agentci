@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^4.0.107",
-    "@ai-sdk/openai": "^4.0.122",
+    "@ai-sdk/openai": "^4.0.126",
     "@ai-sdk/provider": "^4.0.39",
     "ai": "^7.0.179",
     "zod": "^4.6.7"
